@@ -1,0 +1,1 @@
+# GeoStampCamera ProGuard rules

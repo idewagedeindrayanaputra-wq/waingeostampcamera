@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mode Koordinat &amp; Google Maps"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <Switch
+            android:id="@+id/swCustomCoords"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gunakan Koordinat Custom (Manual)"
+            android:layout_marginTop="4dp" />
+
+        <EditText
+            android:id="@+id/etGmapsLink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tempel Link Google Maps (opsional)"
+            android:inputType="textUri" />
+
+        <EditText
+            android:id="@+id/etCustomLat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Latitude (contoh: -4.89876)"
+            android:inputType="numberSigned|numberDecimal" />
+
+        <EditText
+            android:id="@+id/etCustomLon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Longitude (contoh: 104.90987)"
+            android:inputType="numberSigned|numberDecimal" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mode Tanggal &amp; Waktu"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <Switch
+            android:id="@+id/swCustomDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gunakan Tanggal Custom (Manual)"
+            android:layout_marginTop="4dp" />
+
+        <EditText
+            android:id="@+id/etCustomDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Format: dd/MM/yyyy HH:mm:ss"
+            android:inputType="text" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Remark / Catatan Foto"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etRemark"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contoh: Survey Lahan BPP Selagai Lingga"
+            android:minLines="2"
+            android:gravity="top"
+            android:inputType="textMultiLine" />
+
+    </LinearLayout>
+</ScrollView>
